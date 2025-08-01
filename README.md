@@ -29,7 +29,7 @@ FirePort is a stealthy TCP SYN port scanner built in Python using `python-nmap`.
 1. Clone this repo:
 
 ```bash
-git clone https://github.com/yourusername/fireport.git
+git clone https://github.com/DeveloperAromal/fireport.git
 
 cd fireport
 
